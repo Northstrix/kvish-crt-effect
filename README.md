@@ -3,9 +3,9 @@ A high-quality, customizable CRT post-processing effect usable both as a Kvish p
 
 SourceForge page: https://sourceforge.net/projects/kvish-crt-effect/
 
-Check it out at: https://northstrix.github.io/kvish-vhs-pack/vhs-pack.html
+Check it out at: https://northstrix.github.io/kvish-crt-effect/crt-effect.html
 
-</br>
+![Alt Kvish CRT Effect Preview](https://raw.githubusercontent.com/Northstrix/kvish-crt-effect/refs/heads/main/crt-effect-preview.webp)
 
 Available localizations:
 
